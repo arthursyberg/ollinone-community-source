@@ -1,0 +1,56 @@
+# Calendar 0.1.0, from https://github.com/arthursyberg/ollinone-official-calendar/releases/tag/v0.1.0
+id: fyi.ollinone.calendar
+name: Calendar
+version: 0.1.0
+license: MIT
+author: OllinOne
+description: Calendars, invitations, booking pages and reminders for everyone on your Hub.
+icon: icon.svg
+category: Productivity
+dataVersion: 1
+
+images:
+  - name: web
+    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:770543ec9e162fb5e46c440a033e6e79d550da95501bf0e3226c32ca4860df9a"
+    web: true
+
+web:
+  address: calendar
+  port: 8080
+  healthCheck: /healthz
+
+needs:
+  databases:
+    - name: main
+      engine: postgres
+  secrets:
+    # OLLINONE_SECRET_APP_KEY: seeds the session-signing and Web Push keys.
+    - name: app-key
+
+settings:
+  - key: SMTP_HOST
+    label: Mail server, to email guests and bookers outside the Hub
+    type: string
+  - key: SMTP_PORT
+    label: Mail server port
+    type: number
+  - key: SMTP_USERNAME
+    label: Mail account
+    type: string
+  - key: SMTP_PASSWORD
+    label: Mail account password
+    type: secret
+  - key: SMTP_FROM
+    label: Address mail is sent from
+    type: string
+  - key: DEFAULT_TIMEZONE
+    label: Time zone for new Users
+    type: string
+    default: UTC
+
+oidc:
+  redirectPaths:
+    - /auth/callback
+
+notices:
+  endpoint: /ollinone/notices
