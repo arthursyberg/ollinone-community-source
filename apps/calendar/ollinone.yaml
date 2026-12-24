@@ -1,8 +1,8 @@
-# Calendar 0.2.0, from https://github.com/arthursyberg/ollinone-official-calendar/releases/tag/v0.2.0
+# Calendar 0.2.1, from https://github.com/arthursyberg/ollinone-official-calendar/releases/tag/v0.2.1
 id: fyi.ollinone.calendar
 name: Calendar
-version: 0.2.0
-changes: Redesigned as a warm calendar for one household, on a computer. Removes email, reminders, push notifications, public booking pages and Calendar's own sign-out; updating permanently deletes their saved data. Calendars, events, sharing, invitations and to-dos are kept.
+version: 0.2.1
+changes: Calendar now follows whoever is signed in to the Hub. Opening it after someone else signs in to the Hub, or after signing out, no longer shows the previous person. Nothing is deleted.
 license: MIT
 author: OllinOne
 description: A warm, shared calendar for everyone in your household.
@@ -12,7 +12,7 @@ dataVersion: 2
 
 images:
   - name: web
-    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:4bac39dad73c3b823208fe08c46f8929feec81a16deea405fe371301fe28d0c6"
+    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:4494bd3e64d3ee9047e0226b2d4103e536efe523aa3199bf9935c5aea30c64bf"
     web: true
 
 web:
