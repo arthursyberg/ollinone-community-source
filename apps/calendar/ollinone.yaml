@@ -3,8 +3,8 @@
 # OllinOne docs/app-package.md). Never change `id`; never lower `dataVersion`.
 id: fyi.ollinone.calendar
 name: Calendar
-version: 0.3.0
-changes: Adds mobile Sister App pairing and Bearer token authentication.
+version: 0.3.1
+changes: Fixes Sister App token introspection and app_url resolution.
 license: MIT
 author: OllinOne
 description: A shared calendar for everyone in your household.
@@ -14,7 +14,7 @@ dataVersion: 2
 
 images:
   - name: web
-    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:9461ae3c40150a7dca1ee266e2065148127add1c2474fda05f1c4b88388bf0e0"
+    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:6320ad35cbb71fdcd2ba5b833f3cf65f244be9b3a81776f0bed5bdc799495139"
     web: true
 
 web:
