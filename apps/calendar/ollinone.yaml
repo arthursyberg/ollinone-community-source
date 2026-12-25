@@ -1,8 +1,10 @@
-# Calendar 0.2.2, from https://github.com/arthursyberg/ollinone-official-calendar/releases/tag/v0.2.2
+# Calendar's App Package. The web image below is a placeholder, replaced with
+# the published image pinned by digest at release time (see scripts/check-package.sh and
+# OllinOne docs/app-package.md). Never change `id`; never lower `dataVersion`.
 id: fyi.ollinone.calendar
 name: Calendar
-version: 0.2.2
-changes: A new look of its own (cool paper, a cobalt sidebar, marker yellow for today) and new icons. Calendars in the old terracotta default turn cobalt; colours you chose stay. Nothing is deleted.
+version: 0.3.0
+changes: Adds mobile Sister App pairing and Bearer token authentication.
 license: MIT
 author: OllinOne
 description: A shared calendar for everyone in your household.
@@ -12,7 +14,7 @@ dataVersion: 2
 
 images:
   - name: web
-    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:cff22f7064981fefe180d724a32b397f7ad84664f654216a24136cc71f7ab152"
+    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:9461ae3c40150a7dca1ee266e2065148127add1c2474fda05f1c4b88388bf0e0"
     web: true
 
 web:
@@ -37,3 +39,9 @@ oidc:
 
 notices:
   endpoint: /ollinone/notices
+
+sisterApp:
+  id: fyi.ollinone.calendar.mobile
+  stores:
+    appStore: https://apps.apple.com/app/ollinone-calendar/id000000000
+    playStore: https://play.google.com/store/apps/details?id=fyi.ollinone.calendar.mobile
