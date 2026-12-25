@@ -1,18 +1,18 @@
-# Calendar 0.2.1, from https://github.com/arthursyberg/ollinone-official-calendar/releases/tag/v0.2.1
+# Calendar 0.2.2, from https://github.com/arthursyberg/ollinone-official-calendar/releases/tag/v0.2.2
 id: fyi.ollinone.calendar
 name: Calendar
-version: 0.2.1
-changes: Calendar now follows whoever is signed in to the Hub. Opening it after someone else signs in to the Hub, or after signing out, no longer shows the previous person. Nothing is deleted.
+version: 0.2.2
+changes: A new look of its own (cool paper, a cobalt sidebar, marker yellow for today) and new icons. Calendars in the old terracotta default turn cobalt; colours you chose stay. Nothing is deleted.
 license: MIT
 author: OllinOne
-description: A warm, shared calendar for everyone in your household.
+description: A shared calendar for everyone in your household.
 icon: icon.svg
 category: Productivity
 dataVersion: 2
 
 images:
   - name: web
-    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:4494bd3e64d3ee9047e0226b2d4103e536efe523aa3199bf9935c5aea30c64bf"
+    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:cff22f7064981fefe180d724a32b397f7ad84664f654216a24136cc71f7ab152"
     web: true
 
 web:
