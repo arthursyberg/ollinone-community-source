@@ -3,7 +3,9 @@
 # never lower `dataVersion`.
 id: fyi.ollinone.spending
 name: Spending
-version: 0.1.0
+version: 0.2.0
+changes: |-
+  Works in a browser on any screen, from phones to wide monitors, with touch alone and with the keyboard alone.
 license: MIT
 author: OllinOne
 # The Shop's list shows the first two lines or so, an App's page all of it.
@@ -15,8 +17,6 @@ description: |-
   Everyone in your household has their own, and nobody else can see it, not even an Admin, unless you share an Account with them by name.
 
   To bring in your banks, you need an account at SimpleFIN, a separate service that reads them and charges a small fee of its own. It can't move money. It is the only outside service that Spending contacts. You can also keep Accounts by hand, without it.
-
-  Spending is made for a computer, not for a phone.
 icon: icon.svg
 screenshots:
   - screenshots/overview.png
@@ -29,7 +29,7 @@ dataVersion: 1
 
 images:
   - name: web
-    image: "ghcr.io/arthursyberg/ollinone-spending@sha256:89ffd66658a24b06d0d6ca7ef9e9234f39ea5f16d114b3858609e6c7e2a6a43a"
+    image: "ghcr.io/arthursyberg/ollinone-spending@sha256:db5e9fbec22bf1639016d29039b523afe81bb74a4cf41ca615ff846058ff611f"
     web: true
     mounts:
       - storage: receipts
