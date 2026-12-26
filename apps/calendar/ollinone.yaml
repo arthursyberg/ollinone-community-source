@@ -3,8 +3,8 @@
 # OllinOne docs/app-package.md). Never change `id`; never lower `dataVersion`.
 id: fyi.ollinone.calendar
 name: Calendar
-version: 0.3.1
-changes: Fixes Sister App token introspection and app_url resolution.
+version: 0.4.0
+changes: Calendar now works in a browser on any screen, with touch alone or mouse and keyboard.
 license: MIT
 author: OllinOne
 description: A shared calendar for everyone in your household.
@@ -14,7 +14,7 @@ dataVersion: 2
 
 images:
   - name: web
-    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:6320ad35cbb71fdcd2ba5b833f3cf65f244be9b3a81776f0bed5bdc799495139"
+    image: "ghcr.io/arthursyberg/ollinone-calendar@sha256:c2c1ffb258ec5795c1fefb5feb249f436371dc57d1950e63bb3119ccce0359bc"
     web: true
 
 web:
