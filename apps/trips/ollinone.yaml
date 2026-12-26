@@ -1,0 +1,39 @@
+# Trips' App Package. At release, the image is filled in with the one just
+# published, pinned by digest (OllinOne docs/app-package.md). Never change `id`;
+# never lower `dataVersion`.
+id: fyi.ollinone.trips
+name: Trips
+version: 0.1.0
+license: MIT
+author: OllinOne
+description: Plan trips together, and keep each one as a lasting memory.
+icon: icon.svg
+category: Travel
+dataVersion: 1
+
+images:
+  - name: web
+    image: "ghcr.io/arthursyberg/ollinone-trips@sha256:def21e2f697469e4fcffb76bd96886f95eb93a0f4c51b7696d8b327941385100"
+    web: true
+    mounts:
+      - storage: files
+        path: /var/lib/trips/files
+
+web:
+  address: trips
+  port: 8080
+  healthCheck: /healthz
+
+needs:
+  databases:
+    - name: main
+      engine: postgres
+  storage:
+    - name: files
+
+oidc:
+  redirectPaths:
+    - /auth/callback
+
+notices:
+  endpoint: /ollinone/notices
